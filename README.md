@@ -1,3 +1,5 @@
+> **This package is no longer maintained.** Tabulation now lives in StatsPAI as `sp.tab`. Install with `pip install statspai`, then `import statspai as sp`. The PyPI release stays up so existing environments keep working. See [StatsPAI](https://github.com/brycewang-stanford/StatsPAI) and its [documentation](https://brycewang-stanford.github.io/StatsPAI/).
+
 # pdtab: Pandas-based Tabulation Library
 
 [![PyPI version](https://badge.fury.io/py/pdtab.svg)](https://badge.fury.io/py/pdtab)
